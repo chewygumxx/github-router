@@ -29,7 +29,7 @@
         "@chewygumxx/cz-commitlint": "^1.0.2",
         "@chewygumxx/markdownlint-cli2-config": "^1.1.0",
         "@chewygumxx/yamllint-config": "^1.0.1",
-        "@types/bun": "^1.4.4",
+        "@types/bun": "^1.4.5",
         "typescript": "^7.0.2",
         "wrangler": "^4.0.0"
     }
