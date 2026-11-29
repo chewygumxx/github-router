@@ -25,7 +25,7 @@
     "devDependencies": {
         "@biomejs/biome": "^2.6.6",
         "@chewygumxx/biome-config": "^1.1.0",
-        "@chewygumxx/commitlint-config": "^1.1.0",
+        "@chewygumxx/commitlint-config": "^1.1.1",
         "@chewygumxx/cz-commitlint": "^1.0.2",
         "@chewygumxx/markdownlint-cli2-config": "^1.1.0",
         "@chewygumxx/yamllint-config": "^1.0.1",
